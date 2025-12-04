@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game list - Best Games</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="games-page">
+  <header>
+        <img src="images/logo.png" alt="Best Games" class="logo">
+  </header> 
+  <nav class="navbar">
+        <ul class="nav-list">
+          <li><a href="index.html" class="button">Home</a></li>
+          <li><a href="games.html" class="button">Games</a></li>
+          <li><a href="wallpapers.html" class="button">Wallpapers</a></li>
+          <li><a href="contact.html" class="button">Contact</a></li>
+          <li><a href="onlinegames.html" class="button">PLAY&nbsp;&nbsp;NOW</a></li>
+        </ul>
+      </nav>
+  <main class="main-container">
+
+    <h1 data-lang="games-h1">A list of the best games</h1>
+    <h3 data-lang="games-h3">These are some of the games I enjoy, and more games will be added to the list shortly.</h3>
+
+<table>
+<thead>
+<tr>
+    <th scope="col">Name:</th>
+    <th scope="col">Developer:</th>
+    <th scope="col">Release year:</th>
+    <th scope="col">Played hours:</th>
+</tr>
+</thead>
+<tbody>
+    <tr>
+      <td>Counter-Strike</td>
+      <td>Valve Corporation</td>  
+      <td>2012</td>
+      <td>1870 hrs</td>
+    </tr>
+    <tr>
+        <td>Overwatch</td>
+        <td>Blizzard</td>
+        <td>2016</td>
+              <td>804 hrs</td>
+    </tr>
+    <tr>
+        <td>League of Legends</td>
+        <td>Riot Games</td>
+        <td>2009</td>
+              <td>630 hrs</td>
+    </tr>
+</tbody>
+</table>
+
+<div class="yt-container">
+<iframe width="854" height="480" src="https://www.youtube.com/embed/ja2x4V76oW0?si=FB7_0hMs4T9QrALX"
+title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+</main>
+
+  <footer>
+    <div class="footer-container">
+    <p>&#169;&nbsp;&nbsp;Alex Liljeson 2025</p>
+    <p  data-lang="footer-p">Thanks for visiting — please credit if you share!</p>
+  </div>
+<div class="lang-switcher">
+    <button onclick="setLanguage('en')" title="English">
+        <img src="images/flag-en.png" alt="English">
+    </button>
+
+    <button onclick="setLanguage('sv')" title="Svenska">
+        <img src="images/flag-sv.png" alt="Svenska">
+    </button>
+
+    <button onclick="setLanguage('pl')" title="Polski">
+        <img src="images/flag-pl.png" alt="Polski">
+    </button>
+
+        <button onclick="setLanguage('es')" title="Español">
+        <img src="images/flag-es.png" alt="Español">
+    </button>
+
+        <button onclick="setLanguage('fr')" title="Français">
+        <img src="images/flag-fr.png" alt="Français">
+    </button>
+</div>
+  </footer>
+<script src="lang.js"></script>
+</body>
+</html> 
